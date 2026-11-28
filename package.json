@@ -1,0 +1,13 @@
+{
+  "name": "the-daily-commit",
+  "version": "1.0.0",
+  "description": "A personal newspaper agent on a Fly.io Sprite that writes a vintage broadsheet about your GitHub repos every morning.",
+  "main": "agent/index.js",
+  "scripts": {
+    "start": "node agent/index.js"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  }
+}
